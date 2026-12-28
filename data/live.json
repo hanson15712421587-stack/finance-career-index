@@ -1,12 +1,82 @@
 {
- "updated_at": "2026-12-28 09:52:11",
+ "updated_at": "2026-12-28 17:07:19",
  "source": "akshare / 东方财富公开数据",
  "treasury": null,
  "errors": {
   "treasury": "bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info(\"bond_zh_us_yield_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-re",
-  "indices": "stock_zh_index_spot_sina 已在 1.20.44 更名为 index_zh_spot_sina，请改用 ak.index_zh_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#change",
-  "industries": "'NoneType' object has no attribute 'text'"
+  "indices": "stock_zh_index_spot_sina 已在 1.20.44 更名为 index_zh_spot_sina，请改用 ak.index_zh_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#change"
  },
  "indices": null,
- "industries": null
+ "industries": {
+  "src": "同花顺",
+  "up": [
+   {
+    "name": "港口航运",
+    "code": "",
+    "chg": 1.24
+   },
+   {
+    "name": "军工装备",
+    "code": "",
+    "chg": 1.18
+   },
+   {
+    "name": "电池",
+    "code": "",
+    "chg": 1.14
+   },
+   {
+    "name": "元件",
+    "code": "",
+    "chg": 1.14
+   },
+   {
+    "name": "风电设备",
+    "code": "",
+    "chg": 1.1
+   },
+   {
+    "name": "通信设备",
+    "code": "",
+    "chg": 0.97
+   },
+   {
+    "name": "钢铁",
+    "code": "",
+    "chg": 0.91
+   },
+   {
+    "name": "种植业与林业",
+    "code": "",
+    "chg": 0.86
+   }
+  ],
+  "down": [
+   {
+    "name": "贵金属",
+    "code": "",
+    "chg": -3.04
+   },
+   {
+    "name": "教育",
+    "code": "",
+    "chg": -2.45
+   },
+   {
+    "name": "影视院线",
+    "code": "",
+    "chg": -2.1
+   },
+   {
+    "name": "房地产",
+    "code": "",
+    "chg": -1.72
+   },
+   {
+    "name": "游戏",
+    "code": "",
+    "chg": -1.67
+   }
+  ]
+ }
 }
