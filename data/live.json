@@ -1,82 +1,12 @@
 {
- "updated_at": "2026-12-28 05:44:55",
+ "updated_at": "2026-12-28 09:52:11",
  "source": "akshare / 东方财富公开数据",
  "treasury": null,
  "errors": {
   "treasury": "bond_zh_us_rate 已在 1.20.41 更名为 bond_zh_us_yield_em，请改用 ak.bond_zh_us_yield_em；参数与返回的列也可能有调整，用 ak.interface_info(\"bond_zh_us_yield_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-re",
-  "indices": "stock_zh_index_spot_sina 已在 1.20.44 更名为 index_zh_spot_sina，请改用 ak.index_zh_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#change"
+  "indices": "stock_zh_index_spot_sina 已在 1.20.44 更名为 index_zh_spot_sina，请改用 ak.index_zh_spot_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_spot_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#change",
+  "industries": "'NoneType' object has no attribute 'text'"
  },
  "indices": null,
- "industries": {
-  "src": "同花顺",
-  "up": [
-   {
-    "name": "保险",
-    "code": "",
-    "chg": 1.93
-   },
-   {
-    "name": "银行",
-    "code": "",
-    "chg": 0.47
-   },
-   {
-    "name": "港口航运",
-    "code": "",
-    "chg": 0.37
-   },
-   {
-    "name": "证券",
-    "code": "",
-    "chg": 0.24
-   },
-   {
-    "name": "电池",
-    "code": "",
-    "chg": 0.17
-   },
-   {
-    "name": "多元金融",
-    "code": "",
-    "chg": -0.17
-   },
-   {
-    "name": "机场航运",
-    "code": "",
-    "chg": -0.48
-   },
-   {
-    "name": "公路铁路运输",
-    "code": "",
-    "chg": -0.48
-   }
-  ],
-  "down": [
-   {
-    "name": "影视院线",
-    "code": "",
-    "chg": -6.49
-   },
-   {
-    "name": "消费电子",
-    "code": "",
-    "chg": -5.17
-   },
-   {
-    "name": "电机",
-    "code": "",
-    "chg": -4.94
-   },
-   {
-    "name": "自动化设备",
-    "code": "",
-    "chg": -4.73
-   },
-   {
-    "name": "元件",
-    "code": "",
-    "chg": -4.7
-   }
-  ]
- }
+ "industries": null
 }
